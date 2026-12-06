@@ -3,12 +3,13 @@
 import { starsEarned } from '../commission/star-targets.js';
 import { chainLength } from '../chain/chain-pay.js';
 import { clientSays } from '../commission/client-says.js';
+import { whatsNewCardHtml } from './whats-new-card.js';
 
 export function sideColumnHtml(state) {
   const c = state.commission;
   const got = starsEarned(state.score, c.stars);
   const stars = c.stars.map((t, i) => `<span class="${i < got ? 'got' : ''}">★ ${t.toLocaleString('en-US')}</span>`).join('');
-  const rows = state.cuts.slice(-6).map((cut, i, arr) => {
+  const rows = state.cuts.slice(-3).map((cut, i, arr) => {
     const link = cut.clasp ? `<div class="link">↳ held <b>${cut.clasp.toUpperCase()}</b></div>` : cut.broken ? '<div class="link broken">✕ chain broken · half pay</div>' : '';
     return `${link}<div class="ledger-row${i === arr.length - 1 ? ' latest' : ''}">
       <span class="n">${cut.number}</span>
@@ -31,6 +32,6 @@ export function sideColumnHtml(state) {
       <div class="says">“${clientSays(last)}”</div>
       <div class="stars-row">${stars}</div></div>
     <div class="card ledger"><h3>THE LEDGER · ${state.cuts.length} OF ${state.cutsMax} CUT · CHAIN ${chain}</h3>${rows || '<div class="line">No stones cut yet.</div>'}</div>
-    <div class="card best-card"><h3>BEST ON OFFER</h3>${best}</div>
+    ${whatsNewCardHtml(best)}
   </aside>`;
 }
