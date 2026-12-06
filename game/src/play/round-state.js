@@ -2,7 +2,7 @@
 import { seededRandom } from '../util/seeded-random.js';
 import { fillLetterBag } from '../tray/letter-bag.js';
 import { refillTray } from '../tray/tray-refill.js';
-import { CUTS_PER_COMMISSION, TUMBLES_PER_COMMISSION } from '../commission/clients.js';
+import { CUTS_PER_COMMISSION, TUMBLES_PER_COMMISSION } from '../commission/cuts-and-tumbles.js';
 
 export function startCommission(commission, index = 0) {
   const random = seededRandom(commission.seed * 7919 + 17);
@@ -17,6 +17,7 @@ export function startCommission(commission, index = 0) {
     typed: '',
     cuts: [],
     alreadyCut: new Set(),
+    clasp: null,
     score: 0,
     tumblesLeft: TUMBLES_PER_COMMISSION,
     cutsMax: CUTS_PER_COMMISSION,
@@ -25,6 +26,4 @@ export function startCommission(commission, index = 0) {
   };
 }
 
-export function cutsLeft(state) {
-  return state.cutsMax - state.cuts.length;
-}
+export { cutsLeft } from './cuts-left.js';

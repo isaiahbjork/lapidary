@@ -11,8 +11,4 @@ export function caratValue(facets, wordLength) {
   return { facetCount: bright.length, dullCount: facets.length - bright.length, carats, dust, flawless, value: flawless ? base * 2 : base };
 }
 
-export function caratEquation(word, v) {
-  const head = `${word.toUpperCase()} HIDES ${v.facetCount} WORD${v.facetCount === 1 ? '' : 'S'}`;
-  const sum = `${v.facetCount} × ${v.carats} CARATS${v.flawless ? ' × 2 FLAWLESS' : ` · ${v.dust.length} DUST`} = ${v.value.toLocaleString('en-US')}`;
-  return { head, sum };
-}
+export { caratEquation } from './carat-equation.js';

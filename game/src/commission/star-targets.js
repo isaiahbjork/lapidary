@@ -1,9 +1,6 @@
-// How many stars a score has earned, and what the next target is.
+// How many stars a score has earned; the next target to chase is gathered from next-star-target.js.
 export function starsEarned(score, stars) {
   return stars.filter((t) => score >= t).length;
 }
 
-export function nextStarTarget(score, stars) {
-  const t = stars.find((s) => score < s);
-  return t === undefined ? null : { target: t, short: t - score, star: stars.indexOf(t) + 1 };
-}
+export { nextStarTarget } from './next-star-target.js';

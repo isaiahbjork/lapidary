@@ -1,10 +1,10 @@
 /* The how-to-play and results screens, laid over the workshop paper. */
 .screen { position: absolute; left: 0; right: 0; top: 64px; bottom: 26px; padding: 18px 28px; background: rgba(247, 239, 224, 0.97); }
 .howto-head { display: flex; align-items: baseline; gap: 20px; }
-.howto-head h1 { margin: 0; font-family: var(--serif); font-size: 64px; letter-spacing: 8px; color: var(--velvet); }
+.howto-head h1 { margin: 0; font-family: var(--serif); font-size: 54px; letter-spacing: 8px; color: var(--velvet); }
 .howto-head h1 i { font-style: normal; color: var(--ruby); }
 .howto-head p { margin: 0; font-size: 26px; font-weight: 800; color: var(--brass); }
-.howto-grid { display: grid; grid-template-columns: 400px 1fr; grid-template-rows: auto auto; gap: 14px 22px; margin-top: 10px; }
+.howto-grid { display: grid; grid-template-columns: 380px 1fr; grid-template-rows: auto auto; gap: 12px 20px; margin-top: 6px; }
 .howto-rules { grid-row: span 2; display: flex; flex-direction: column; gap: 10px; }
 .rule { display: flex; gap: 12px; background: var(--ivory); border: 2px solid #e3cf9f; border-radius: 14px; padding: 10px 14px; }
 .rule > b { flex: none; width: 34px; height: 34px; border-radius: 50%; background: var(--velvet); color: #fff; display: grid; place-items: center; font-size: 18px; font-weight: 900; }
@@ -18,11 +18,11 @@
 .ex-keys { margin-top: 8px; font-size: 13px; font-weight: 700; display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
 .howto-ladder { background: var(--ivory); border: 2px solid #e3cf9f; border-radius: 14px; padding: 10px 14px; }
 .howto-ladder h3 { margin: 0 0 6px; font-size: 12px; letter-spacing: 2px; color: var(--brass); }
-.howto-ladder ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 3px 14px; }
-.howto-ladder li { font-size: 13px; font-weight: 700; color: var(--ink-soft); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.howto-ladder ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 2px 12px; }
+.howto-ladder li { font-size: 11.5px; font-weight: 700; color: var(--ink-soft); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .howto-ladder li b { display: inline-block; width: 20px; color: var(--brass); }
 .howto-ladder li.here { color: var(--velvet); }
-.howto-go { position: absolute; right: 28px; top: 34px; font-size: 18px; font-weight: 900; color: var(--velvet); display: flex; gap: 8px; align-items: center; }
+.howto-go { position: absolute; left: 28px; bottom: 18px; font-size: 18px; font-weight: 900; color: var(--velvet); display: flex; gap: 8px; align-items: center; }
 
 .res-head small { font-size: 13px; font-weight: 800; letter-spacing: 2px; color: var(--brass); }
 .res-head h1 { margin: 2px 0 0; font-family: var(--serif); font-size: 42px; color: var(--velvet); }
@@ -52,3 +52,15 @@
 .twist-card p { margin: 0; font-size: 16px; font-weight: 800; color: var(--velvet); line-height: 1.35; }
 .jewel-box { margin-top: 10px; display: flex; flex-wrap: wrap; gap: 4px; }
 .jewel-box span { font-size: 11px; font-weight: 900; letter-spacing: 1px; color: #fff; padding: 2px 6px; border-radius: 5px; }
+.ex-arrow { position: absolute; top: 2px; width: 60px; text-align: center; font-size: 13px; font-weight: 800; color: #cfe3dc; line-height: 1.25; }
+.ex-arrow b { color: #ffd76a; letter-spacing: 2px; font-size: 15px; }
+.howto-example .twist-card { margin-top: 10px; }
+.howto-example .twist-card p { font-size: 15px; }
+.res-row .lk { font-style: normal; font-size: 12px; font-weight: 900; color: #a3802f; letter-spacing: 1px; margin-right: 6px; white-space: nowrap; }
+.res-row .lk.br { color: var(--bad); }
+.res-row .dots { align-items: center; }
+.howto-ladder { padding: 8px 12px; }
+.ex-sum { font-size: 14px; }
+.res-marks .marks { display: flex; flex-wrap: wrap; gap: 4px; }
+.res-marks .marks span { font-size: 10.5px; font-weight: 900; letter-spacing: 0.8px; padding: 3px 6px; border-radius: 6px; background: #efe6d3; color: #b8ab92; }
+.res-marks .marks span.on { background: var(--velvet); color: var(--brass-hi); }

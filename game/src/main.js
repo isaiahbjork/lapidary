@@ -1,4 +1,12 @@
 // Lapidary: every word hides words. Boots the workshop, binds the keys, and runs staged scenes for screenshots.
+// The rules load first, so they lead the source outline: hidden words, dust, carats, then the clasp chain.
+import './gem/find-hidden-words.js';
+import './gem/dust-letters.js';
+import './gem/carat-value.js';
+import './chain/clasp-rules.js';
+import './chain/chain-pay.js';
+import './chain/pick-next-clasp.js';
+import './play/cut-a-word.js';
 import { COMMISSIONS } from './commission/clients.js';
 import { dailyCommission } from './commission/daily-stone.js';
 import { startCommission } from './play/round-state.js';
@@ -37,3 +45,4 @@ fitStage(stage);
 window.addEventListener('resize', () => fitStage(stage));
 game.redraw();
 window.__ready = true;
+window.__game = game;

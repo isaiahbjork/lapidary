@@ -4,28 +4,8 @@
 import { cutAWord } from '../play/cut-a-word.js';
 import { stewardCut } from '../play/steward-autoplay.js';
 import { refillTray } from '../tray/tray-refill.js';
-
-export function dealStonesFor(state, word) {
-  const need = word.toLowerCase().split('');
-  const tray = [...state.tray];
-  const keep = [];
-  for (const ch of need) {
-    const i = tray.findIndex((t, k) => t === ch && !keep.includes(k));
-    if (i >= 0) keep.push(i);
-  }
-  const missing = [...need];
-  for (const k of keep) missing.splice(missing.indexOf(tray[k]), 1);
-  let slot = 0;
-  for (const ch of missing) {
-    while (keep.includes(slot)) slot++;
-    const bi = state.bag.indexOf(ch);
-    if (bi >= 0) state.bag.splice(bi, 1);
-    state.bag.push(tray[slot]);
-    tray[slot] = ch;
-    keep.push(slot);
-  }
-  state.tray = tray;
-}
+import { claspForStagedWord } from './clasp-for-staged-word.js';
+import { dealStonesFor } from './deal-stones-for.js';
 
 export function runStagedScene(state, params) {
   const words = (params.get('words') || '').split(',').filter(Boolean);
@@ -45,4 +25,4 @@ export function runStagedScene(state, params) {
   return state;
 }
 
-export { refillTray };
+export { claspForStagedWord, dealStonesFor, refillTray };

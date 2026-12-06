@@ -43,3 +43,10 @@
 .baguette s { text-decoration-thickness: 2px; }
 .stone.dust { background: repeating-linear-gradient(135deg, #b9ad98 0 5px, #c7bca8 5px 10px); color: #8b7f6b; box-shadow: inset 0 -5px 0 rgba(0,0,0,0.12), 0 6px 0 #7d715d; opacity: 0.8; }
 .stone.dust .idx { color: #6b604e; letter-spacing: 1px; }
+.stone.held { background: linear-gradient(160deg, #fff4cc 0%, #ffd978 60%, #e5ad3a 100%); box-shadow: inset 0 -5px 0 rgba(150, 95, 10, 0.35), inset 0 2px 0 #fff, 0 6px 0 #a06d12, 0 0 0 3px #ffe39a, 0 10px 16px rgba(0, 0, 0, 0.35); }
+.stone.held .idx { color: #7a4f06; letter-spacing: 1px; }
+.baguette.clasp { outline: 3px solid #ffd76a; outline-offset: -3px; }
+.baguette .clasp-ct { background: #ffd76a; color: var(--velvet-2); }
+.baguette .pick { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); width: 20px; height: 20px; border-radius: 50%; background: rgba(0, 0, 0, 0.3); color: #fff; font-size: 12px; letter-spacing: 0; display: grid; place-items: center; text-shadow: none; }
+.baguette .pick.on { background: #ffd76a; color: var(--velvet-2); }
+.baguette.next { filter: drop-shadow(0 0 6px #ffd76a); }

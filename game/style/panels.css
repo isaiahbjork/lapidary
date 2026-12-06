@@ -12,9 +12,9 @@
 .ledger-row { display: grid; grid-template-columns: 20px 1fr auto auto; gap: 8px; align-items: center; padding: 5px 0; border-bottom: 1.5px dashed #eadcbf; font-weight: 800; }
 .ledger-row:last-child { border-bottom: 0; }
 .ledger-row .n { font-size: 12px; color: #b4a27f; }
-.ledger-row .w { font-family: var(--serif); font-size: 17px; letter-spacing: 1.5px; color: var(--velvet); }
+.ledger-row .w { font-family: var(--serif); font-size: 20px; letter-spacing: 1.5px; color: var(--velvet); }
 .ledger-row .f { font-size: 12px; color: var(--ink-soft); text-align: right; white-space: nowrap; }
-.ledger-row .v { font-size: 18px; color: var(--ink); min-width: 44px; text-align: right; }
+.ledger-row .v { font-size: 21px; color: var(--ink); min-width: 44px; text-align: right; }
 .ledger-row.latest { background: #fff3cf; border-radius: 8px; padding-left: 4px; padding-right: 4px; }
 .ledger-row .dots { display: inline-flex; gap: 1px; margin-right: 4px; vertical-align: middle; }
 .ledger-row .dots i { width: 6px; height: 6px; transform: rotate(45deg); display: inline-block; }
@@ -25,3 +25,16 @@
 .best-card .line.you b { color: var(--emerald); }
 .d-g2 { background: var(--amethyst); } .d-g3 { background: var(--ruby); } .d-g4 { background: var(--topaz); }
 .d-g5 { background: var(--emerald); } .d-g6 { background: var(--sapphire); } .d-g7 { background: #bfe0ff; } .d-dull { background: var(--dull); }
+.ledger .link { font-size: 12px; font-weight: 800; color: #a3802f; padding: 2px 0 0 28px; letter-spacing: 0.5px; }
+.ledger .link b { letter-spacing: 1.5px; color: #8a5f0c; }
+.ledger .link.broken { color: var(--bad); }
+.ledger-row { padding: 3px 0; }
+.client-card .says { font-family: var(--serif); font-size: 18px; font-weight: 700; line-height: 1.3; color: var(--velvet); }
+.stair { display: flex; flex-direction: column; gap: 6px; margin-top: 4px; }
+.stair-row { display: flex; align-items: center; gap: 6px; }
+.stair-tiles { flex: 1; display: flex; gap: 2px; }
+.stair-tiles i { font-style: normal; display: grid; place-items: center; border-radius: 4px; background: #f3e6c8; box-shadow: inset 0 -2px 0 rgba(150, 110, 50, 0.3); font-family: var(--serif); font-weight: 800; color: var(--ink); }
+.stair-tiles i.held { background: linear-gradient(160deg, #fff1c2, #ffd36a); color: #4a3004; box-shadow: inset 0 -2px 0 rgba(150, 95, 10, 0.45); }
+.stair-tiles i.kept { outline: 2px solid #e2b350; outline-offset: -1px; }
+.stair-row b { font-size: 17px; font-weight: 900; color: var(--velvet); min-width: 36px; text-align: right; }
+.stair-row em.br { font-style: normal; font-size: 10px; font-weight: 900; color: var(--bad); letter-spacing: 1px; }

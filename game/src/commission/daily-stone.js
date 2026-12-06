@@ -1,5 +1,5 @@
 // The daily tray: one commission a day for a year, seeded by the date, the same for every player.
-import { seedFromText } from '../util/seeded-random.js';
+import { seedFromText } from '../util/seed-from-text.js';
 
 export const DAILY_COUNT = 365;
 
