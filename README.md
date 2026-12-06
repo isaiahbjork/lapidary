@@ -13,14 +13,22 @@ across all of them.
 SPACESHIP hides SPA, PA, ACE, PACE, ACES, SPACE, PACES, SPACES, HI, HIP and SHIP: 11 words × 41 carats.
 QUICKLY hides only QUICK.
 
+Then the twist that makes it a chain: **keep one of the hidden words as the clasp** and build your next word
+around it. The clasp's letters stay on the bench; every other letter comes from the tray. SHIPMENT hides SHIP;
+keep SHIP, add S, P, A, C, E and you have SPACESHIP, which hides nine more. Drop the clasp and the chain
+breaks: that cut pays half. So every cut is two decisions: which word hides the most, and which of its hidden
+words gives the next cut the most room.
+
 A letter that no hidden word touches turns to **dust**. A cut with no dust is **flawless** and pays double.
-A hidden word shines only once per commission: cut it again and its gem is grey.
+A hidden word shines only once per commission (the clasp excepted): cut it again and its gem is grey.
+After each cut the client says what they think of the stone, and the necklace along the bench shows the chain.
 
 ## Play
 
 Serve `game/` with any static server and open `index.html` in desktop Chrome. No install, no network.
 
-- **A–Z** type from your tray (or click the stones), **Enter** cuts, **Backspace** erases, **Esc** clears
+- **A–Z** type from your tray and the clasp (or click the stones), **Enter** cuts, **Backspace** erases, **Esc** clears
+- **1–9** (or a click on a gem) chooses which hidden word to keep as the next clasp
 - **Tab** tumbles the tray for nine fresh stones (twice a commission)
 - **?** opens the how-to-play screen
 
@@ -32,8 +40,9 @@ public-domain ENABLE list) and 26,752 everyday words that can hide inside them.
 
 ## Code
 
-`game/src/` is split by job: `words/` (the lexicon), `gem/` (slicing a word, finding hidden words, dust,
-carat value, gem lanes), `tray/` (the bag, spelling from the tray, refills, tumbles), `commission/`
-(clients, stars, the daily tray), `play/` (a commission's state, the cut, best-in-tray, the steward that
-plays staged scenes), `view/` and `input/`. Screenshots are real renders of staged scenes
-(`?shot=play&c=11&words=comets,hike,spaceship&typed=star`).
+`game/src/` is split into small files with one job each: `words/` (the word book), `gem/` (slicing a word,
+finding hidden words, dust, carat value, gem lanes), `chain/` (clasp rules, clasp choices, chain pay),
+`tray/` (the bag, spelling from the tray, refills, tumbles), `commission/` (clients, stars, the daily tray,
+what the client says), `play/` (a commission's state, checking and pricing a cut, best on offer, the steward
+that plays staged scenes), `view/` and `input/`. Screenshots are real renders of staged scenes, for example
+`?shot=play&c=11&words=women,shipment,spaceship&typed=palaces`.
