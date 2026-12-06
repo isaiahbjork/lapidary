@@ -30,11 +30,3 @@
 .ledger .link.broken { color: var(--bad); }
 .ledger-row { padding: 3px 0; }
 .client-card .says { font-family: var(--serif); font-size: 18px; font-weight: 700; line-height: 1.3; color: var(--velvet); }
-.stair { display: flex; flex-direction: column; gap: 6px; margin-top: 4px; }
-.stair-row { display: flex; align-items: center; gap: 6px; }
-.stair-tiles { flex: 1; display: flex; gap: 2px; }
-.stair-tiles i { font-style: normal; display: grid; place-items: center; border-radius: 4px; background: #f3e6c8; box-shadow: inset 0 -2px 0 rgba(150, 110, 50, 0.3); font-family: var(--serif); font-weight: 800; color: var(--ink); }
-.stair-tiles i.held { background: linear-gradient(160deg, #fff1c2, #ffd36a); color: #4a3004; box-shadow: inset 0 -2px 0 rgba(150, 95, 10, 0.45); }
-.stair-tiles i.kept { outline: 2px solid #e2b350; outline-offset: -1px; }
-.stair-row b { font-size: 17px; font-weight: 900; color: var(--velvet); min-width: 36px; text-align: right; }
-.stair-row em.br { font-style: normal; font-size: 10px; font-weight: 900; color: var(--bad); letter-spacing: 1px; }

@@ -61,6 +61,3 @@
 .res-row .dots { align-items: center; }
 .howto-ladder { padding: 8px 12px; }
 .ex-sum { font-size: 14px; }
-.res-marks .marks { display: flex; flex-wrap: wrap; gap: 4px; }
-.res-marks .marks span { font-size: 10.5px; font-weight: 900; letter-spacing: 0.8px; padding: 3px 6px; border-radius: 6px; background: #efe6d3; color: #b8ab92; }
-.res-marks .marks span.on { background: var(--velvet); color: var(--brass-hi); }
