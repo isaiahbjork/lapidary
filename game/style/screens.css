@@ -61,3 +61,8 @@
 .res-row .dots { align-items: center; }
 .howto-ladder { padding: 8px 12px; }
 .ex-sum { font-size: 14px; }
+.howto .rule h3 { font-size: 23px; line-height: 1.15; }
+.howto .rule p { font-size: 14.5px; }
+.howto .howto-example { grid-row: span 2; }
+.howto .ex-sum { font-size: 16px; }
+.howto .twist-card p { font-size: 18px; }
