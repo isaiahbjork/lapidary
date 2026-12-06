@@ -1,0 +1,58 @@
+:root {
+  --paper: #f7efe0;
+  --paper-2: #efe3cc;
+  --ink: #2a2218;
+  --ink-soft: #6b5b45;
+  --brass: #b8862f;
+  --brass-hi: #e2b350;
+  --velvet: #1f4744;
+  --velvet-2: #173734;
+  --velvet-hi: #2b5c57;
+  --ivory: #fffaf0;
+  --amethyst: #8e5cd9;
+  --ruby: #d93a5a;
+  --topaz: #f29a1f;
+  --emerald: #1f9e6a;
+  --sapphire: #2a6be0;
+  --diamond: #dff1ff;
+  --dull: #a99f90;
+  --ok: #1f8a5a;
+  --bad: #c43a3a;
+  --sans: "Avenir Next", "Avenir", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --cond: "Avenir Next Condensed", "Arial Narrow", "Avenir Next", sans-serif;
+  --serif: "Iowan Old Style", "Palatino", "Georgia", serif;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: #e9dcc3; }
+#viewport { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; }
+#stage {
+  position: relative;
+  width: 1280px;
+  height: 800px;
+  flex: none;
+  transform-origin: center center;
+  background:
+    radial-gradient(1200px 500px at 50% -10%, #fff8ea 0%, rgba(255, 248, 234, 0) 70%),
+    repeating-linear-gradient(90deg, rgba(120, 90, 50, 0.035) 0 2px, transparent 2px 9px),
+    var(--paper);
+  color: var(--ink);
+  font-family: var(--sans);
+  overflow: hidden;
+  user-select: none;
+}
+#status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.num { font-variant-numeric: tabular-nums; }
+.key {
+  display: inline-block;
+  min-width: 26px;
+  padding: 2px 7px;
+  border-radius: 6px;
+  background: var(--ivory);
+  border: 1.5px solid #cdbb98;
+  box-shadow: 0 2px 0 #cdbb98;
+  font-weight: 800;
+  font-size: 13px;
+  text-align: center;
+  color: var(--ink);
+}

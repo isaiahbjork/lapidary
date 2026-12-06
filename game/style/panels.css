@@ -1,0 +1,27 @@
+/* The right column: the client's card, the ledger of cuts and the best-in-tray note. */
+.side { position: absolute; left: 926px; top: 200px; width: 326px; height: 534px; display: flex; flex-direction: column; gap: 10px; }
+.card { background: var(--ivory); border: 2px solid #e3cf9f; border-radius: 16px; padding: 12px 14px; }
+.card h3 { margin: 0 0 6px; font-size: 12px; font-weight: 900; letter-spacing: 2px; color: var(--brass); }
+.client-card .who { font-family: var(--serif); font-size: 18px; font-weight: 700; }
+.client-card .charm { margin-top: 6px; display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 800; color: var(--ink-soft); }
+.client-card .charm b { padding: 2px 10px; border-radius: 8px; background: var(--brass-hi); color: var(--velvet-2); letter-spacing: 3px; font-size: 16px; }
+.stars-row { margin-top: 8px; display: flex; gap: 6px; }
+.stars-row span { flex: 1; text-align: center; border-radius: 8px; padding: 3px 0; font-size: 13px; font-weight: 900; background: #f0e4ca; color: var(--ink-soft); }
+.stars-row span.got { background: var(--velvet); color: var(--brass-hi); }
+.ledger { flex: 1; overflow: hidden; }
+.ledger-row { display: grid; grid-template-columns: 20px 1fr auto auto; gap: 8px; align-items: center; padding: 5px 0; border-bottom: 1.5px dashed #eadcbf; font-weight: 800; }
+.ledger-row:last-child { border-bottom: 0; }
+.ledger-row .n { font-size: 12px; color: #b4a27f; }
+.ledger-row .w { font-family: var(--serif); font-size: 17px; letter-spacing: 1.5px; color: var(--velvet); }
+.ledger-row .f { font-size: 12px; color: var(--ink-soft); text-align: right; white-space: nowrap; }
+.ledger-row .v { font-size: 18px; color: var(--ink); min-width: 44px; text-align: right; }
+.ledger-row.latest { background: #fff3cf; border-radius: 8px; padding-left: 4px; padding-right: 4px; }
+.ledger-row .dots { display: inline-flex; gap: 1px; margin-right: 4px; vertical-align: middle; }
+.ledger-row .dots i { width: 6px; height: 6px; transform: rotate(45deg); display: inline-block; }
+.ledger-row .dots i:nth-child(n+9) { display: none; }
+.best-card { background: #fff7e0; }
+.best-card .line { font-size: 15px; font-weight: 800; color: var(--ink); line-height: 1.35; }
+.best-card .line b { font-family: var(--serif); letter-spacing: 1.5px; color: var(--ruby); }
+.best-card .line.you b { color: var(--emerald); }
+.d-g2 { background: var(--amethyst); } .d-g3 { background: var(--ruby); } .d-g4 { background: var(--topaz); }
+.d-g5 { background: var(--emerald); } .d-g6 { background: var(--sapphire); } .d-g7 { background: #bfe0ff; } .d-dull { background: var(--dull); }

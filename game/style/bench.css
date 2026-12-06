@@ -1,0 +1,72 @@
+/* The top strip, the rule ribbon, the headline and the velvet bench the cut stone lies on. */
+.top-strip {
+  position: absolute; left: 0; right: 0; top: 0; height: 64px;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 28px;
+  border-bottom: 2px solid #e0cfae;
+  background: linear-gradient(#fffaf0, #f5ead6);
+}
+.logo { display: flex; align-items: baseline; gap: 12px; }
+.logo b { font-family: var(--serif); font-size: 34px; letter-spacing: 5px; font-weight: 800; color: var(--velvet); }
+.logo b i { font-style: normal; color: var(--ruby); }
+.logo span { font-size: 14px; font-weight: 700; color: var(--ink-soft); letter-spacing: 1px; text-transform: uppercase; }
+.commission-name { text-align: center; line-height: 1.1; }
+.commission-name small { display: block; font-size: 12px; font-weight: 800; letter-spacing: 2px; color: var(--brass); }
+.commission-name strong { font-family: var(--serif); font-size: 21px; font-weight: 700; }
+.top-right { display: flex; align-items: center; gap: 18px; }
+.cut-pips { display: flex; gap: 4px; align-items: center; font-weight: 800; font-size: 13px; letter-spacing: 1px; color: var(--ink-soft); }
+.cut-pips i { width: 14px; height: 14px; transform: rotate(45deg); border-radius: 2px; background: #e2d4b8; display: inline-block; margin: 0 1px; }
+.cut-pips i.done { background: var(--emerald); }
+.cut-pips i.now { background: var(--brass-hi); box-shadow: 0 0 0 2px #fff, 0 0 0 4px var(--brass-hi); }
+.score-box { text-align: right; line-height: 1; }
+.score-box b { font-size: 34px; font-weight: 900; color: var(--velvet); }
+.score-box small { display: block; font-size: 12px; font-weight: 800; color: var(--ink-soft); letter-spacing: 1px; margin-top: 3px; }
+.score-box small em { color: var(--brass); font-style: normal; }
+
+.rule-ribbon {
+  position: absolute; left: 28px; right: 28px; top: 74px; height: 46px;
+  display: grid; grid-template-columns: 1fr 1.1fr 1.1fr; gap: 12px;
+}
+.rule-chip {
+  display: flex; align-items: center; gap: 10px;
+  background: var(--ivory); border: 2px solid #e3cf9f; border-radius: 12px;
+  padding: 0 14px; font-weight: 800; font-size: 17px; letter-spacing: 0.3px; color: var(--ink); white-space: nowrap;
+}
+.rule-chip b {
+  flex: none; width: 28px; height: 28px; border-radius: 50%;
+  background: var(--velvet); color: #fff; display: grid; place-items: center; font-size: 16px;
+}
+
+.headline {
+  position: absolute; left: 28px; right: 28px; top: 128px; height: 66px;
+  display: flex; align-items: baseline; gap: 22px; white-space: nowrap;
+}
+.headline h1 { margin: 0; font-size: 42px; font-weight: 900; letter-spacing: -0.5px; color: var(--velvet); font-family: var(--sans); }
+.headline h1 em { font-style: normal; color: var(--ruby); }
+.headline h2 { margin: 0; font-size: 26px; font-weight: 900; color: var(--brass); }
+.headline.refused h1 { color: var(--bad); }
+
+.bench {
+  position: absolute; left: 28px; top: 200px; width: 884px; height: 418px;
+  border-radius: 22px;
+  background:
+    radial-gradient(500px 260px at 50% 30%, var(--velvet-hi), rgba(43, 92, 87, 0) 75%),
+    repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.025) 0 2px, transparent 2px 5px),
+    var(--velvet);
+  box-shadow: inset 0 0 0 5px #c99a45, inset 0 0 0 7px #8a6526, inset 0 10px 30px rgba(0, 0, 0, 0.35), 0 8px 22px rgba(80, 50, 10, 0.25);
+  overflow: hidden;
+}
+.bench-label {
+  position: absolute; left: 22px; top: 14px; font-size: 12px; font-weight: 800; letter-spacing: 2px; color: #cfe3dc; opacity: 0.85;
+}
+.bench-label b { color: var(--brass-hi); }
+.bench-tag {
+  position: absolute; right: 18px; top: 12px; padding: 4px 10px; border-radius: 8px;
+  font-size: 13px; font-weight: 900; letter-spacing: 1.5px; color: var(--velvet-2); background: var(--brass-hi);
+}
+.bench-row { position: absolute; left: 0; right: 0; display: flex; justify-content: center; }
+.bench-empty {
+  position: absolute; inset: 0; display: grid; place-items: center; text-align: center;
+  color: #cfe3dc; font-size: 22px; font-weight: 700; line-height: 1.5;
+}
+.bench-tag.flawless { background: linear-gradient(115deg, #fff, #dff1ff 40%, #fff3d6 70%, #fff); }
