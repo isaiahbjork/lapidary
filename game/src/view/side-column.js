@@ -30,7 +30,7 @@ export function sideColumnHtml(state) {
     <div class="card client-card"><h3>${c.client.toUpperCase()}:</h3>
       <div class="says">“${clientSays(last)}”</div>
       <div class="stars-row">${stars}</div></div>
-    <div class="card ledger"><h3>THE LEDGER · ${state.cuts.length} OF ${state.cutsMax} CUT · CHAIN OF ${chain}</h3>${rows || '<div class="line">No stones cut yet.</div>'}</div>
+    <div class="card ledger"><h3>THE LEDGER · ${state.cuts.length} OF ${state.cutsMax} CUT · CHAIN ${chain}</h3>${rows || '<div class="line">No stones cut yet.</div>'}</div>
     <div class="card best-card"><h3>BEST ON OFFER</h3>${best}</div>
   </aside>`;
 }

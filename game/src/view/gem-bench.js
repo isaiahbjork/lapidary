@@ -19,7 +19,7 @@ function stoneHtml(cut, i, x, top, w, h, pitch) {
 export function gemBenchHtml(state, cut = state.cuts[state.cuts.length - 1]) {
   if (!cut) {
     return `<section class="bench"><div class="bench-label">THE BENCH</div>
-      <div class="bench-empty">Type a word from your tray and press <span class="key">ENTER</span> to cut it.<br>Every word hiding inside it will light up here.</div></section>`;
+      <div class="bench-empty"><div>Type a word from your tray and press <span class="key">ENTER</span> to cut it.<br>Every word hiding inside it will light up here.</div></div></section>`;
   }
   const n = cut.word.length;
   const pitch = Math.min(94, Math.floor((BENCH_W - 70) / n));
